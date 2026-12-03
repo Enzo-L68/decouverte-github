@@ -15,4 +15,5 @@ Ce format n’est **pas une obligation**, mais il offre les **avantages** suivan
 - *Compatible* avec de nombreux éditeurs de texte et utilisable sur différentes plateformes.
 - *Facile à convertir* : peut être exporté en HTML, PDF, Word et d’autres formats.
 - **Maxence il a une calvitie imposante** 
+- *Ils sont dans nos campagnes*
 Petit mémo Markdown [ici](https://www.markdownlang.com/fr/cheatsheet/)
